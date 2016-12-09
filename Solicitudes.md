@@ -73,7 +73,7 @@
   "activity": "Venta de manjar",
   "municipality": "Puerto Natales.",
   "city": "Puerto Natales.",
-  "address": "perez rosales 123,
+  "address": "perez rosales 123",
   "email": "csalmones@gmail.com",
   "phone": "(56)-65- xxxxxxxx"
 }
