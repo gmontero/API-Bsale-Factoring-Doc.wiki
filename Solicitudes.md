@@ -4,9 +4,9 @@
 
 ####Ejemplos
 
-* `GET /v1/requests/2.json
-* `GET /v1/requests/5.json
-* `GET /v1/requests/87.json
+* `GET /v1/requests/2.json`
+* `GET /v1/requests/5.json`
+* `GET /v1/requests/87.json`
 
 
 ####Respuesta
@@ -59,9 +59,9 @@
 
 ####Ejemplos
 
-* `GET /v1/requests/2/clients/4.json
-* `GET /v1/requests/5/clients/281.json
-* `GET /v1/requests/87/clients/2.json
+* `GET /v1/requests/2/clients/4.json`
+* `GET /v1/requests/5/clients/281.json`
+* `GET /v1/requests/87/clients/2.json`
 
 ####Respuesta
 ```json
@@ -88,7 +88,7 @@
 - **municipality**, comuna del cliente (String).
 - **city**, ciudad del cliente (String).
 - **address**, dirección del cliente (String).
-- **email**, correo eléctronico del cliente (String).
+- **email**, correo electrónico del cliente (String).
 - **phone**, teléfonos del cliente(String)
 
 ## GET una documento de una solicitud
@@ -97,9 +97,9 @@
 
 ####Ejemplos
 
-* `GET /v1/requests/2/documents/31931.json
-* `GET /v1/requests/2/documents/31932.json
-* `GET /v1/requests/2/documents/31933.json
+* `GET /v1/requests/2/documents/31931.json`
+* `GET /v1/requests/2/documents/31932.json`
+* `GET /v1/requests/2/documents/31933.json`
 
 ####Respuesta
 ```json
@@ -160,9 +160,9 @@
 - **totalAmount**, monto total del documento (Float).
 - **urlXml**, respaldo del documento electrónico (String).
 - **informedSii**, indica si el documento fue informado al SII, 0 es correcto, 1 es enviado, 2 es rechazado (Integer).
-- **technicalAcknowledge**, indica si el documento tiene acuse tecnico, 0 es NO, 1 es Si (Integer).
-- **merchandiseAcknowledge**, indica si el documento tiene acuse de mercaderia, 0 es NO, 1 es Si (Integer).
-- **merchandiseAcknowledgeDate**, fecha del acuse de mercaderia (Integer).
+- **technicalAcknowledge**, indica si el documento tiene acuse técnico, 0 es NO, 1 es Si (Integer).
+- **merchandiseAcknowledge**, indica si el documento tiene acuse de mercadería, 0 es NO, 1 es Si (Integer).
+- **merchandiseAcknowledgeDate**, fecha del acuse de mercadería (Integer).
 - **commercialAcknowledge**, indica si el documento tiene acuse comercial, 0 es NO, 1 es Si (Integer).
 - **details**, nodo que indica los detalles de un documento.
 - **details - id**, identificador único del detalle (Integer).
@@ -179,9 +179,9 @@
 
 ####Ejemplos
 
-* `GET /v1/requests/2/offers/8.json
-* `GET /v1/requests/5/offers/9.json
-* `GET /v1/requests/90/offers/14.json
+* `GET /v1/requests/2/offers/8.json`
+* `GET /v1/requests/5/offers/9.json`
+* `GET /v1/requests/90/offers/14.json`
 
 
 ####Respuesta
@@ -219,12 +219,12 @@
 - **number**, numero de la oferta (String).
 - **amount**, monto de la oferta (Float).
 - **urlConditions**, url donde el cliente puede ver las condiciones de la oferta en caso de tener (String).
-- **textConditions**, descripcion general de las condiciones de la oferta (String).
+- **textConditions**, descripción general de las condiciones de la oferta (String).
 - **subjectToConditions**, indica si la oferta esta sujeta a condiciones (Boolean).
 - **generationDate**, fecha y hora en que se genero la oferta (Integer).
 - **expirationDate**, fecha y hora en que va a vencer la oferta (Integer).
 - **approved**, indica si la oferta fue aceptada (Boolean).
-- **contactInfo**, informacion de contacto (String).
+- **contactInfo**, información de contacto (String).
 - **rejectedByClient**, indica si la oferta fue rechazada por el cliente (Boolean).
 - **rejectedClientMotive**, motivo del rechazo del cliente (String).
 - **rejectedByFactoring**, indica si el factoring rechazo hacer una oferta (Boolean).
@@ -244,14 +244,14 @@
 
 ####Ejemplos
 
-* `GET /v1/requests/2/clients/2/sales.json
-* `GET /v1/requests/5/clients/281/sales?receivercode=1-9.json
-* `GET /v1/requests/90/clients/25/sales?permonth=1.json
-* `GET /v1/requests/5/clients/281/sales?receivercode=1-9&permonth=1.json
+* `GET /v1/requests/2/clients/2/sales.json`
+* `GET /v1/requests/5/clients/281/sales?receivercode=1-9.json`
+* `GET /v1/requests/90/clients/25/sales?permonth=1.json`
+* `GET /v1/requests/5/clients/281/sales?receivercode=1-9&permonth=1.json`
 
 ####Respuesta
 
-Ventas por cliente los ultimos 12 meses según la fecha de la solicitud.
+Ventas por cliente los últimos 12 meses según la fecha de la solicitud.
 ```json
 {
   "fromDate": 1448743942,
@@ -261,7 +261,7 @@ Ventas por cliente los ultimos 12 meses según la fecha de la solicitud.
 }
 ```
 
-Ventas entre un emisor y receptor los ultimos 12 meses (receivercode=1-9)
+Ventas entre un emisor y receptor los últimos 12 meses (receivercode=1-9)
 ```json
 {
   "fromDate": 1448743942,
@@ -272,7 +272,7 @@ Ventas entre un emisor y receptor los ultimos 12 meses (receivercode=1-9)
 }
 ```
 
-Ventas por cliente los ultimos 12 meses agrupado por mes (permonth=1).
+Ventas por cliente los últimos 12 meses agrupado por mes (permonth=1).
 ```json
 {
   "fromDate": 1448743942,
