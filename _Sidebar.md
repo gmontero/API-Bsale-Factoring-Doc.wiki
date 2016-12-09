@@ -2,9 +2,4 @@
 * [[Comenzando a utilizar la API]]
 * [[Herramientas útiles]]
 * [[Solicitudes]]
-  * [[Estructura JSON|Atributos-dinámicos#wiki-estructura-json]]
-  * [[GET lista de atributos|Atributos-dinámicos#wiki-obtener-una-colección-de-atributos-dinámicos]]
-  * [[GET único atributo|Atributos-dinámicos#wiki-obtener-un-atributo-dinámico]]
-  * [[GET detalles|Atributos-dinámicos#wiki-obtener-detalles-de-un-atributo-dinámico]]
-  * [[GET detalle único|Atributos-dinámicos#wiki-obtener-un-de-detalle-de-un-atributo-dinámico]]
-* 
+  * [[GET una solicitud de oferta|Solicitudes#wiki-get-una-solicitud-de-oferta]]
