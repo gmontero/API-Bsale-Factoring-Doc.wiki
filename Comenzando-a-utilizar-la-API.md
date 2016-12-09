@@ -16,6 +16,6 @@ Las peticiones son HTTP REST por lo que se debe especificar el método que se va
 Un ejemplo de petición utilizando [cURL] seria:
 
 ```sh
-curl -i -H "access_token: tutokendeacceso" -X GET https://factoring-api.bsale.cl/v1/requests/90.json
+curl -i -H "access_token: tutokendeacceso" -X GET http://factoring-api.bsale.cl/v1/requests/90.json
 ```
 [cURL]:http://curl.haxx.se/
