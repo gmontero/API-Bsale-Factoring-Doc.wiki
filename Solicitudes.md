@@ -429,7 +429,7 @@ Ventas por cliente los últimos 12 meses agrupado por mes (permonth=1).
 * POST /v1/requests/:identificador_solicitud/offers.json` 
 
 Se debe enviar un Json con la siguiente estructura.
-
+```json
 {
   "reqId": 90,
   "number": "123",
@@ -448,7 +448,7 @@ Se debe enviar un Json con la siguiente estructura.
     }
   ]
 }
-
+```
 ####Explicación estructura
 
 - **reqId**, identificador unico de la solicitud (Integer).
