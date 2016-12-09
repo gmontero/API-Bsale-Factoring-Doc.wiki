@@ -91,7 +91,7 @@
 - **email**, correo electrónico del cliente (String).
 - **phone**, teléfonos del cliente(String)
 
-## GET una documento de una solicitud
+## GET un documento de una solicitud
 
 * `GET /v1/requests/:identificador_solicitud/documents/:identificador_documento.json` 
 
