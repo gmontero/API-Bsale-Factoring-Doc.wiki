@@ -463,4 +463,4 @@ Se debe enviar un Json con la siguiente estructura.
 
 ## PUT dar por pagada una oferta
 
-* PUT /v1/requests/:identificador_solicitud/offers/:identificador_oferta/paid.json` 
+* PUT `/v1/requests/:identificador_solicitud/offers/:identificador_oferta/paid.json` 
