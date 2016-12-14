@@ -245,9 +245,9 @@
 ####Ejemplos
 
 * `GET /v1/requests/2/clients/2/sales.json`
-* `GET /v1/requests/5/clients/281/sales?receivercode=1-9.json`
-* `GET /v1/requests/90/clients/25/sales?permonth=1.json`
-* `GET /v1/requests/5/clients/281/sales?receivercode=1-9&permonth=1.json`
+* `GET /v1/requests/5/clients/281/sales.json?receivercode=1-9`
+* `GET /v1/requests/90/clients/25/sales.json?permonth=1`
+* `GET /v1/requests/5/clients/281/sales.json?receivercode=1-9&permonth=1`
 
 ####Respuesta
 
